@@ -1,0 +1,1 @@
+/usr/bin/c++ -O3 -DNDEBUG CMakeFiles/tervid.dir/main.cpp.o CMakeFiles/tervid.dir/RawImage.cpp.o CMakeFiles/tervid.dir/VideoPlayer.cpp.o -o tervid  _deps/ftxui-build/libftxui-screen.a _deps/ftxui-build/libftxui-dom.a _deps/ftxui-build/libftxui-component.a _deps/ftxui-build/libftxui-dom.a _deps/ftxui-build/libftxui-screen.a 

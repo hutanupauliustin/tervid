@@ -36,6 +36,10 @@ public:
     RawImage& operator=(RawImage&&) noexcept = default;
 
     int operator-(const RawImage& right) const; // The distance between two images
+    
+    inline Pixel at(int x,int y) const{
+        return this->pixels[x + y * this->length];
+    }; 
 };
 
 #endif
