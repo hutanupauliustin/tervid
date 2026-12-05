@@ -113,7 +113,7 @@ int main(int argc, char **argv)
             double progress = vid.frame_no_total > 0
             ? std::min(1.0, (double)frame_no / vid.frame_no_total) : 0.0;
             
-            Element pause_icon = hbox(text("[PAUSED]"));
+            Element pause_icon = text("[PAUSED]") | bold | color(Color::White);
             
             Element video = window(text(" " + std::string(argv[1]) + " "),
             std::make_shared<VideoView>(frame, m));
